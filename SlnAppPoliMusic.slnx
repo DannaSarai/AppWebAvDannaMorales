@@ -9,6 +9,7 @@
     <Project Path="WebAppPoliMusicV3/WebAppPoliMusicV3.csproj" Id="6fdccf77-05a9-446b-a1d3-e181715dfcb7" />
   </Folder>
   <Folder Name="/WebAppPoliMusicV4_ASPX_ASMX_F4.8/">
+    <Project Path="WebApiPoliMusicRestXMLV4/WebApiPoliMusicRestXMLV4.csproj" Id="5cc31be7-26bd-46ea-83a4-e5b1cd3c6f8c" />
     <Project Path="WebAppPoliMusicV4/WebAppPoliMusicV4.csproj" Id="e96d8146-567d-43f4-81e9-0fdd24751029">
       <BuildDependency Project="WebServicePoliMusicV4/WebServicePoliMusicV4.csproj" />
     </Project>
